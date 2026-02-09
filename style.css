@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    /* background-color:  #1f1f1f; */
+}
+/* #743ff9  #f3f7f7 #91dd57 */
+
+
+.start{
+    width: 100%;
+    height: 100vh;;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #91dd57;
+
+}
+.start_content{
+    width: 50%;
+    align-items: center;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.start_img img{
+    width: 60px;
+}
+.start_img h3{
+    font-size: 30px;
+    color: #f3f7f7;
+    font-style: italic;
+}
+.start2 h4{
+    font-size: 60px;
+    color: #f3f7f7;
+}
+.start2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.start2 button {
+    width: 100%;
+    background-color: #743ff9;
+    color: #f3f7f7;
+    padding: 15px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.insert button{
+    width: 100%;
+    background-color: #743ff9;
+    color: #f3f7f7;
+    padding: 15px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.insert h3{
+    color: #f3f7f7;
+}
+.insert{
+    gap: 10px;
+    width: 50%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.start_content h3{
+    color: #f3f7f7;
+}
+.start_content select{
+    width: 40%;
+    border: none;
+    padding: 10px 10px;
+    border-radius: 20px;
+    background-color: #54892cbf;
+    color: #f3f7f7;
+    font-size: 16px;
+
+}
+.pin{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    gap: 10px;
+}
+.pin1{
+    width: 12.5%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 10px 30px;
+    background: none;
+    border: solid #f3f7f7;
+    border-radius: 15px;
+    border-width: 1px;
+    background-color: #743ff91b;
+}
+.pin1 h2{
+   color: #f3f7f7;
+}
+.account{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 60%;
+}
+.act1{
+    width: 33.3%;
+    color: #f3f7f793;
+border: solid #f3f7f793;
+    border-width: 1px;
+    padding: 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.act{
+    width: 33.3%;
+    background-color: #743ff9;
+    color: #f3f7f7;
+    padding: 10px 10px;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.amount input{
+    width: 100%;
+    border: none;
+    padding: 10px 10px;
+    border-radius: 20px;
+    background-color: #54892cbf;
+    color: #f3f7f7;
+    font-size: 16px;
+
+}
+.amount ::placeholder{
+    color: #f3f7f785;
+    font-size: 16px;
+
+}
